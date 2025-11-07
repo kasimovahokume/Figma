@@ -1,0 +1,404 @@
+.main_content{
+    background-color: var( --secondary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main_left{
+    padding: 161px 0 161px 144px;
+}
+.main_title{
+    color: var(--maintitle-color);
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    font-size: 64px;
+    line-height: 76px;
+    width: 90%;
+
+}
+.text{
+    color: var(--maingreen-color);
+    font-family: "Inter", sans-serif;
+}
+.main_text{
+    color: var(--maintext-color);
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    line-height: 24px;
+    padding-top: 16px;
+    padding-bottom: 32px;
+}
+.main_btn{
+    background-color: var(--maingreen-color);
+    color: var(--buttontext-color);
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    padding: 14px 32px;
+    border-radius: 4px;
+    display: flex;
+    gap: 10px;
+}
+
+.main_right{
+    padding: 96px 144px 96px 0 ;
+}
+
+/* SECOND PART */
+
+.second_title{
+    color: var(--maintitle-color);
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 36px;
+    padding-top: 40px;
+    line-height: 44px;
+}
+.second_text{
+    color: var(--maintext-color);
+    display: flex;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    padding-top: 8px;
+    line-height: 24px;
+}
+.second_img{
+    display: flex;
+    justify-content: space-between;
+    padding: 49px 144px 40px 144px;
+}
+.snext_title{
+    color: var(--maintitle-color);
+    padding-left: 449;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 36px;
+    font-family: "Inter", sans-serif;
+}
+.snext_text{
+    color: var(--maintext-color);
+    display: flex;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    padding-top: 8px;
+    padding-bottom: 16px;
+
+}
+.card_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 127px;
+
+}
+.card{
+    width: 17%;
+    height: auto;
+    background-color: var(--buttontext-color);
+    display: flex;
+    padding: 24px 32px;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px 0px #ABBED133;
+
+}
+.icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box1_title{
+    color: var(--maintitle-color);
+    font-weight: 700;
+    font-size: 28px;
+    font-family: "Inter", sans-serif;
+    line-height: 36px;
+
+}
+.box1_text{
+    color: var(--maintext-color);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+
+}
+
+.info_container{
+    display: flex;
+    justify-content: space-between;
+}
+.info_container img{
+    padding: 42px 49px 48px 144px;
+}
+.info_information{
+    padding: 124px 144px 82px 0;
+}
+.info_title{
+    width: 80%;
+    color: var(--maintitle-color);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 44px;
+    font-family: "Inter", sans-serif;
+    padding-bottom: 16px;
+}
+.info_text{
+    color: var(--maintext-color);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    line-height: 20px;
+}
+.info_btn{
+    margin-top: 32px;
+    font-family: "Inter", sans-serif;
+}
+
+ /* THIRD PART  */
+
+ .third{
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--secondary-color);
+ }
+
+ .third_left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+ }
+ .third_left h4{
+    color: var(--maintitle-color);
+    font-weight: 600;
+    font-size: 38px;
+    font-family: "Inter", sans-serif;
+    line-height: 44px;
+    width: 63%;
+    padding-bottom: 8px;
+ }
+ .third_left h4 span{
+    color: var(--maingreen-color);
+ }
+ .third_left p{
+    color: var(--navbartext-color);
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    padding-right: 70px;
+    line-height: 24px;
+ }
+ .third_right{
+    display: flex;
+    gap: 30px;
+    padding: 64px 144px 64px 72px;
+ }
+
+ .third_box1{
+    display: flex;
+    gap: 16px;
+    
+ }
+ .number{
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 36px;
+
+ }
+ .th_text{
+    color: var(--maintext-color);
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    line-height: 24px;
+ }
+
+ .th_boxs_connector{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+ }
+ .th_hand{
+    width: 48px;
+    height: 48px;
+ }
+ /* FOURTH PART */
+
+ .fourth{
+
+    display: flex;
+ }
+ .fourth_left{
+    padding: 48px 49px 48px 144px;
+ }
+ .fourth_right {
+    padding: 110px 144px 62px 0;
+ }
+ .fourth_right h3{
+    width: 95%;
+    color: var(--maintitle-color);
+    font-weight: 600;
+    font-size: 38px;
+    font-family: "Inter", sans-serif;
+    line-height: 44px;
+ }
+ .fourth_right p{
+    width: 80%;
+    padding-top: 16px;
+    color: var(--maintext-color);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    line-height: 1.43;
+ }
+
+ /* FIFTH PART */
+ .fifth{
+    display: flex;
+    background-color: var(--secondary-color);
+ }
+ .fifth_img{
+    padding: 32px 78px 32px 144px;
+ }
+ .fifth_info {
+    padding: 73px 144px 73px 0;
+ }
+ .fifth_text1{
+    color: var(--maintext-color);
+    font-weight: 500;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    line-height: 24px;
+ }
+ .fifth_info h6{
+    color: var(--maingreen-color);
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    line-height: 28px;
+    padding-top: 16px;
+    padding-bottom: 8px;
+ }
+.text2{
+    color: var(--Nautrelgrey-color);
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+/* SIXTIH PART  */
+
+.sixtih_title{
+    color: var(--maintitle-color);
+    font-weight: 600;
+    font-size: 36px;
+    font-family: "Inter", sans-serif;
+    line-height: 44px;
+    text-align: center;
+    padding-top: 48px;
+}
+.sixth_text{
+    color: var(--maintext-color);
+    padding: 8px 406px 16px 406px;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    line-height: 24px;
+    text-align: center;
+}
+.sixtih_card_images{
+    display: flex;
+    padding-left: 144px;
+    padding-right: 144px;
+    gap: 24px;
+    align-items: center; 
+}
+.card-image{
+    border-radius: 8px;
+}
+.s_c_t{
+    color: var(--maintext-color);
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    line-height: 28px;
+    padding-bottom: 12px;
+}
+.sixth_card_t{
+    width: 96%;
+}
+.six_link{
+    color: var(--maingreen-color);
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    line-height: 28px;
+    padding: 24px 8px 8px 48px;
+}
+.six_simvol{
+    padding-right: 77px;
+}
+.sixtih_card_content{
+    background-color: var(--secondary-color);
+    width: 317px;
+    height: 176px;
+    overflow: hidden;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 8px 16px 0 #ABBED166;
+    text-align: center;
+    position: relative;
+    bottom: 96px;
+    left: 25px;
+    right: 25px;
+}
+
+/* SEVENTH PART */
+.seventh{
+    background-color: var( --secondary-color);
+}
+
+.seventh_content h4{
+    color: var( --navbartitle-color);
+    padding: 32px 300px;
+    font-weight: 600;
+    font-size: 64px;
+    font-family: "Inter", sans-serif;
+    line-height: 76px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+.seventh_btn{
+    background-color: var(--maingreen-color);
+    color: var(--buttontext-color);
+    border-radius: 4px;
+    padding: 14px 8px 14px 32px;
+    margin: 0 631px 32px 631px;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    line-height: 24px;
+    text-align: center;
+}
+.seventh_simvol{
+    padding-right: 16px;
+}
